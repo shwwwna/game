@@ -1,0 +1,10 @@
+# Serves the games as static files. A push to main deploys them through Cloudflare Workers Builds.
+name = "game"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
+
+[[routes]]
+pattern = "game.bysnstudio.com"
+custom_domain = true
